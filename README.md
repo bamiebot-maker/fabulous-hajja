@@ -12,7 +12,7 @@ A premium product-showcase website for Fabulous Hajja Enterprise, an Abuja-based
 - Technical SEO, Open Graph metadata and Store/LocalBusiness JSON-LD
 - Dynamic `robots.txt` and `sitemap.xml`
 - Accessible semantic markup and reduced-motion support
-- Vercel-ready Next.js App Router architecture
+- Portable Next.js App Router architecture
 
 ## Technology
 
@@ -56,19 +56,17 @@ Preview the production server locally:
 npm run start
 ```
 
-## Deploying to Vercel
+## Deployment
 
-1. Import the GitHub repository into Vercel.
-2. Keep the detected framework preset as **Next.js**.
-3. Deploy once to receive the production domain.
-4. In **Project Settings → Environment Variables**, add:
+1. Deploy the project with any host that supports Next.js 16 and Node.js 20.9+.
+2. Set the production environment variable:
 
    ```text
    NEXT_PUBLIC_SITE_URL=https://your-production-domain.com
    ```
 
-5. Apply it to Production, Preview and Development as needed.
-6. Redeploy so canonical URLs, metadata, `robots.txt`, `sitemap.xml` and JSON-LD use the final domain.
+3. Build and start the application with `npm run build` and `npm run start`.
+4. Redeploy after changing the domain so canonical URLs, metadata, `robots.txt`, `sitemap.xml` and JSON-LD use the final value.
 
 No additional build configuration is required.
 

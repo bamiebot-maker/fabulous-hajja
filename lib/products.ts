@@ -41,7 +41,7 @@ export const products: Product[] = [
     category: "Livestock",
     description:
       "Well-kept goats, rams and sheep available for family needs, festive occasions and event supply.",
-    image: "/images/nigerian-livestock.webp",
+    image: "/images/goats-rams-sheep.webp",
     alt: "Healthy goat, ram and sheep at a clean livestock farm",
   },
   {
@@ -66,7 +66,7 @@ export const products: Product[] = [
     category: "Furniture",
     description:
       "Professional desks, ergonomic chairs and workspace furniture for productive offices and business environments.",
-    image: "/images/furniture-showroom.webp",
+    image: "/images/office-furniture.webp",
     alt: "Walnut office desk and ergonomic chair in a premium furniture showroom",
   },
   {
@@ -82,7 +82,7 @@ export const products: Product[] = [
     category: "Foodstuffs",
     description:
       "Wholesome yam tubers and traditional elubo for dependable household cooking and bulk food supply enquiries.",
-    image: "/images/nigerian-foodstuffs.webp",
+    image: "/images/yam-elubo.webp",
     alt: "Fresh yam tubers and Nigerian elubo flour with staple foodstuffs",
   },
 ];

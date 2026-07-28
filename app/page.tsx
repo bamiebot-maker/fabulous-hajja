@@ -10,6 +10,7 @@ import {
   SparkleIcon,
   WhatsAppIcon,
 } from "@/components/icons";
+import { ExperienceEnhancer } from "@/components/experience-enhancer";
 import { ProductCollection } from "@/components/product-collection";
 import { SiteHeader } from "@/components/site-header";
 import { createWhatsAppUrl, getSiteUrl, siteConfig } from "@/lib/site";
@@ -97,6 +98,8 @@ const businessJsonLd = {
 export default function HomePage() {
   return (
     <>
+      <ExperienceEnhancer />
+
       <a className="skip-link" href="#main-content">
         Skip to main content
       </a>
